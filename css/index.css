@@ -1,0 +1,433 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+  margin: 0;
+  font-family: "Roboto";
+  background-image: url("../photos/Group\ 48\ 1.png");
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0;
+}
+
+ul,
+li {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.container {
+  /* width screen =  1440
+    space left and right = 84px
+    1440 - 84 * 2 = 1280
+    padding left and right = 15px */
+  padding-left: 25px;
+  padding-right: 25px;
+  margin: 0 auto;
+  width: 1250px;
+}
+
+.header {
+    background: rgba(1, 45, 99, 1);
+    padding: 16px 165px 17px 168px;
+}
+
+.nav__link {
+    color: rgba(199, 199, 199, 1);
+    font-style: Light;
+    font-size: 24px;
+    font-weight: 300;
+    line-height: 28px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.nav__link:hover {
+    color: rgba(255, 255, 255, 1);
+    font-weight: 400;
+    transition: all 0.3s ease;
+}
+
+.nav__list {
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav {
+  display: flex;
+  gap: 150px;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.hero {
+  background-image: url("../photos/BG.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 94px 0px 350px 0px;
+}
+
+.hero__brand-text {
+  color: rgba(255, 255, 255, 1);
+  font-family: "PT Serif";
+  font-size: 48px;
+  font-weight: 400;
+  line-height: 58px;
+  margin: 0;
+}
+
+.hero__title {
+  color: rgba(255, 255, 255, 1);
+  font-family: "Playfair Display";
+  font-size: 144px;
+  font-weight: 400;
+  line-height: 192px;
+}
+
+.hero__subtitle {
+  color: rgba(255, 255, 255, 1);
+  font-family: "Playfair Display";
+  font-size: 72px;
+  font-weight: 400;
+  line-height: 96px;
+}
+
+.hero__text {
+  color: rgba(255, 255, 255, 1);
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 21px;
+  width: 508px;
+}
+
+.hero__button {
+  color: rgba(255, 255, 255, 1);
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 28px;
+  border-radius: 10px;
+  background: rgba(142, 50, 198, 1);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 0;
+  cursor: pointer;
+  width: 254px;
+  height: 67px;
+  margin-top: 41px;
+}
+
+.benefits {
+  background-image: url("../photos/BG-2.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 105px 0px 140px 0px;
+  border-bottom: 3px solid white;
+}
+
+.benefits__list {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  border: 5px solid rgba(142, 50, 198, 1);
+  padding: 25px 0px 25px 0px;
+}
+
+.benefits__item1 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  border-right: 1px solid rgba(255, 255, 255, 1);
+  padding-right: 50px;
+}
+
+.benefits__item2 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  border-right: 1px solid rgba(255, 255, 255, 1);
+  padding-right: 105px;
+}
+
+.benefits__item3 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.benefits__title {
+  color: rgba(255, 255, 255, 1);
+  font-family: "Playfair Display";
+  font-size: 36px;
+  font-weight: 400;
+  line-height: 48px;
+  text-align: center;
+  width: 159px;
+}
+
+.reviews {
+  background-image: url("../photos/BG-3.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 25px 0px 114px 0px;
+  border-bottom: 2px solid white;
+}
+
+.reviews__title {
+  color: rgba(255, 255, 255, 1);
+  font-family: "Playfair Display";
+  font-size: 48px;
+  font-weight: 400;
+  line-height: 64px;
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.lkl {
+  display: flex;
+  justify-content: space-between;
+}
+
+.reviews__card1 {
+  border-radius: 15px;
+  box-shadow: 0px 14px 0px -5px rgba(123, 84, 179, 1),
+              0px 30px 0px -13px rgba(83, 57, 120, 1);
+  background: linear-gradient(135.00deg,
+              rgba(0, 229, 230, 1) 7.292%,
+              rgba(0, 168, 247, 1) 26.042%,
+              rgba(154, 118, 249, 1) 62.5%,
+              rgba(204, 94, 194, 1) 100%);
+  display: flex;
+  flex-direction: column;
+  padding: 49px 14px 29px 13px;
+}
+
+.reviews__card2 {
+  border-radius: 15px;
+  box-shadow: 0px 14px 0px -5px rgba(145, 89, 177, 1),
+              0px 30px 0px -13px rgba(97, 51, 124, 1);
+  background: linear-gradient(135.00deg,
+               rgba(255, 104, 180, 1) 0%,
+               rgba(255, 69, 225, 1) 26.042%,
+               rgba(206, 58, 255, 1) 62.841%,
+               rgba(137, 97, 255, 1) 100%);
+  display: flex;
+  flex-direction: column;
+  padding: 49px 14px 29px 13px;
+}
+
+.reviews__card3 {
+  border-radius: 15px;
+  box-shadow: 0px 14px 0px -5px rgba(185, 90, 76, 1),
+              0px 30px 0px -13px rgba(115, 47, 38, 1);
+  background: linear-gradient(135.00deg,
+            rgba(255, 225, 40, 1) 0%,
+            rgba(255, 155, 92, 1) 30.208%,
+            rgba(255, 131, 129, 1) 63.286%,
+            rgba(255, 84, 137, 1) 100%);
+  display: flex;
+  flex-direction: column;
+  padding: 49px 9px 29px 13px;
+}
+
+.reviews__text {
+  color: rgba(255, 255, 255, 1);
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 28px;
+  width: 228px;
+}
+
+.reviews__date {
+  color: rgba(216, 216, 216, 1);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 16px;
+}
+
+.reviews__name {
+  color: rgba(255, 255, 255, 1);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 16px;
+  margin: 0;
+}
+
+.reviews__since {
+  color: rgba(216, 216, 216, 1);
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 14px;
+  margin: 0;
+}
+
+.reviews__author {
+  display: flex;
+  gap: 5px;
+}
+
+.human {
+  display: flex;
+  flex-direction: column;
+
+}
+
+.order {
+  background-image: url("../photos/BG-4.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 21px 0px 40px 0px;
+}
+
+.h3-f {
+  color: rgba(255, 255, 255, 1);
+  font-size: 48px;
+  font-weight: 400;
+  line-height: 64px;
+  text-align: center;
+  font-family: "Playfair Display";
+  margin-bottom: 33px;
+}
+
+.order__form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 19px;
+}
+
+.order__input1 {
+  border-radius: 50px;
+  background: rgba(255, 255, 255, 1);
+  color: rgba(149, 149, 149, 1);
+  font-size: 28px;
+  font-weight: 400;
+  line-height: 33px;
+  padding: 11px 400px 11px 24px;
+  border: 0;
+}
+
+.order__input {
+  border-radius: 50px;
+  background: rgba(255, 255, 255, 1);
+  color: rgba(149, 149, 149, 1);
+  font-size: 28px;
+  font-weight: 400;
+  line-height: 33px;
+  padding: 11px 300px 11px 24px;
+  border: 0;
+}
+
+.order__button {
+  padding: 20px 49px 24px 48px;
+  color: rgba(255, 255, 255, 1);
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 28px;
+  border-radius: 16px;
+  background: rgba(142, 50, 198, 1);
+  border: 0;
+}
+
+footer {
+  background: rgba(2, 22, 53, 1);
+  padding: 45px 0px 35px 0px;
+}
+
+.footer__link {
+  color: rgba(255, 255, 255, 1);
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 28px;
+  text-decoration: none;
+}
+
+.footer__link2 {
+  color: rgba(255, 255, 255, 1);
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 28px;
+}
+
+.footer__questions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer__emails {
+  display: flex;
+  flex-direction: column;
+  text-align: right;
+  gap: 10px;
+}
+
+.kkk {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid rgba(155, 155, 155, 1);
+  padding-bottom: 21px;
+}
+
+.footer__copyright {
+  color: rgba(255, 255, 255, 1);
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 21px;
+}
+
+.footer__country {
+  color: rgba(255, 255, 255, 1);
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 21px;
+  margin: 0;
+}
+
+.footer__brand-text {
+  color: rgba(255, 255, 255, 1);
+  font-family: "PT Serif";
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 29px;
+  margin: 0;
+}
+
+.footer__brand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.footer__info {
+  display: flex;
+  justify-content: space-between;
+}
+
+.ft {
+  display: flex;
+  flex-direction: column;
+}
